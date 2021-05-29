@@ -12,3 +12,6 @@
 - [Funcionalidades vistas](Funcionalidades-detalladas-vistas-en-las-pruebas-de-Regresion)
 - [Escenarios de prueba VRT](Escenarios-de-pruebas-de-regresión-(Ghost-3.3.0----Ghost-3.42.5))
 - [Pros y Contras de la herramienta BackStopJS](Pros-y-Contras-de-BackStopJS)
+
+** Pruebas Manuales exploratorias **
+- [Pruebas manuales exploratorias](https://github.com/EdgarLunaG-442/EscenarioPruebasW8/wiki/Pruebas-manuales-exploratorias)
