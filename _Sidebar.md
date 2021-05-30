@@ -1,6 +1,7 @@
 ## Menú
 
 **Generacion de datos**
+- [Funcionalidades vistas](Funcionalidades-E2E-Fake-Data)
 - [Estrategia de generación de datos para las pruebas](https://github.com/EdgarLunaG-442/EscenariosPruebas/wiki/Estrategia-de-generaci%C3%B3n-de-datos-para-pruebas)
 
 **E2E Tests**
