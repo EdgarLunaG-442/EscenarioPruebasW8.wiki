@@ -16,4 +16,4 @@
 - [Pros y Contras de la herramienta BackStopJS](Pros-y-Contras-de-BackStopJS)
 
 **Pruebas Manuales exploratorias**
-- [Pruebas manuales exploratorias](https://github.com/EdgarLunaG-442/EscenarioPruebasW8/wiki/Pruebas-manuales-exploratorias)
+- [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
