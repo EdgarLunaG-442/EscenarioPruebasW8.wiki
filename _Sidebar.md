@@ -3,6 +3,8 @@
 **Semana 8 - Entrega Final**
 - [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
 - [Documento de Estrategia de pruebas](Estrategia-de-pruebas)
+- [Escenarios de prueba detallados](Escenarios-de-prueba-E2E)
+- [Escenarios de prueba clasificación](Escenarios-de-prueba-clasificacion)
 
 **Generacion de datos**
 - [Funcionalidades vistas](Funcionalidades-E2E-Fake-Data)
