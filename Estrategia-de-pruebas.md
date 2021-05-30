@@ -1,0 +1,2 @@
+En el siguiente link encontrará la estrategia final de pruebas: (En el documento se encuentra el link al video final)
+https://misopruebasautomatizadas.blob.core.windows.net/proyectosemana8/Estrategia-pruebas-final.pdf
