@@ -1,5 +1,9 @@
 ## Menú
 
+**Semana 8 - Entrega Final**
+- [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
+- [Documento de Estrategia de pruebas](Estrategia-de-pruebas)
+
 **Generacion de datos**
 - [Funcionalidades vistas](Funcionalidades-E2E-Fake-Data)
 - [Escenarios de prueba E2E con fake data](Escenarios-Fake-Data)
@@ -15,6 +19,3 @@
 - [Escenarios de prueba VRT](Escenarios-de-pruebas-de-regresión-(Ghost-3.3.0----Ghost-3.42.5))
 - [Pros y Contras de la herramienta BackStopJS](Pros-y-Contras-de-BackStopJS)
 
-**Semana 8 - Entrega Final**
-- [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
-- [Documento de Estrategia de pruebas](Estrategia-de-pruebas)
