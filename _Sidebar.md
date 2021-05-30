@@ -15,5 +15,6 @@
 - [Escenarios de prueba VRT](Escenarios-de-pruebas-de-regresión-(Ghost-3.3.0----Ghost-3.42.5))
 - [Pros y Contras de la herramienta BackStopJS](Pros-y-Contras-de-BackStopJS)
 
-**Pruebas Manuales exploratorias**
+**Semana 8 - Entrega Final**
 - [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
+- [Documento de Estrategia de pruebas](Estrategia-de-pruebas)
