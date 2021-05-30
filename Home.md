@@ -1,3 +1,7 @@
+### Notas
+
+Para encontrar información Navegue en el Menú a la derecha, para la última entrega consulte información de la derecha. Para instrucciones de ejecución de código consulte los README de cada respectiva carpeta.
+
 ### Integrantes
 
 |Nombre          |Correo                    |
