@@ -3,7 +3,7 @@
 **Semana 8 - Entrega Final**
 - [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
 - [Documento de Estrategia de pruebas](Estrategia-de-pruebas)
-- [Escenarios de prueba detallados](Escenarios-de-prueba-E2E)
+- [Escenarios de prueba detallados](Escenarios-de-prueba)
 - [Escenarios de prueba tabla de clasificación](Escenarios-de-prueba-clasificacion)
 
 **Generacion de datos**
@@ -13,7 +13,7 @@
 
 **E2E Tests**
 - [Funcionalidades vistas](Funcionalidades-detalladas-vistas-en-las-pruebas-E2E)
-- [Escenarios de prueba E2E](Escenarios-de-prueba-E2E)
+- [Escenarios de prueba E2E](Escenarios-de-prueba)
 - [Pros y Contras de la herramienta Playwright](Pros-y-Contras-herramienta-Playwright)
 
 **Visual Regresión Testing**
