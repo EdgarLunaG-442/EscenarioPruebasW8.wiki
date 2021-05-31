@@ -1,10 +1,12 @@
 ## Menú
 
-**Semana 8 - Entrega Final**
-- [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
+**Estrategia de pruebas y consolidado de escenarios**
 - [Documento de Estrategia de pruebas](Estrategia-de-pruebas)
 - [Escenarios de prueba detallados](Escenarios-de-prueba)
 - [Escenarios de prueba tabla de clasificación](Escenarios-de-prueba-clasificacion)
+
+**Pruebas exploratorias manuales**
+- [Pruebas manuales exploratorias](Pruebas-manuales-exploratorias)
 
 **Generacion de datos**
 - [Funcionalidades vistas](Funcionalidades-E2E-Fake-Data)
