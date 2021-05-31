@@ -18,7 +18,7 @@
 - [Escenarios de prueba E2E](Escenarios-de-prueba)
 - [Pros y Contras de la herramienta Playwright](Pros-y-Contras-herramienta-Playwright)
 
-**Visual Regresión Testing**
+**Visual Regression Testing**
 - [Funcionalidades vistas](Funcionalidades-detalladas-vistas-en-las-pruebas-de-Regresion)
 - [Escenarios de prueba VRT](Escenarios-de-pruebas-de-regresión-(Ghost-3.3.0----Ghost-3.42.5))
 - [Pros y Contras de la herramienta BackStopJS](Pros-y-Contras-de-BackStopJS)
