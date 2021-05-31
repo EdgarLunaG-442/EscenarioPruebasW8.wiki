@@ -1,6 +1,15 @@
 ### Notas
 
-Para encontrar información Navegue en el Menú a la derecha, para la última entrega consulte información de la derecha. Para instrucciones de ejecución de código consulte los README de cada respectiva carpeta.
+Para encontrar información navegue en el menú de la derecha. Podrá encontrar:
+* La estrategía de pruebas.
+* Una descripción de los escenarios utilizados.
+* Una clasificación de los escenarios sobre en qué técnica fueron utilizados.
+* Las pruebas exploratorias manuales.
+* Pruebas E2E con generación de datos.
+* Pruebas E2E.
+* Visual regression testing.
+
+Las instrucciones de ejecución de código se encuentran en los README de cada carpeta.
 
 ### Integrantes
 
